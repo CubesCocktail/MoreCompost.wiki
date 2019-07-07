@@ -53,8 +53,8 @@ The permission for the first section is morecompost.drops.tier2, while the permi
       * *weight:int* weight of the probability that will drop will be chosen, *default 1*
       * *type:enum* type of the drop, *default item*, available: *item, experience*
       * *material:enum* material type of the item to be dropped, *default DIRT*, *used by: item*
-      * *minCount:int* minimum count of items that will be dropped
-      * *maxCount:int* maximum count of items that will be dropped
+      * *minCount:int* minimum count of items that will be dropped, *default 1*, *used by: item*
+      * *maxCount:int* maximum count of items that will be dropped, *default 1*, *used by: item*
       * *displayName:String* display name of the material, *used by: item*
       * *lore:List<String>* list of string of the lore, *used by: item*
       * *minAmount:int* minimum amount of experience that will be dropped, *used by: experience*
