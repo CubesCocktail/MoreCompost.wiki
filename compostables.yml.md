@@ -31,3 +31,5 @@ default:
     chance: 0.1
 ```
 Note that the permission for tier2 is morecompost.compostables.tier2, while the permission for tier1 is morecompost.compostables.tier1.
+
+### Parameters of compostables.yml
