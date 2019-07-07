@@ -33,3 +33,10 @@ default:
 Note that the permission for tier2 is morecompost.compostables.tier2, while the permission for tier1 is morecompost.compostables.tier1.
 
 ### Parameters of compostables.yml
+
+* *[key]:ConnfigurationSection* is the key of the permission
+    * *[id]:ConfigurationSection* section of a compostable
+      * *minRolls:int* minimum number of rolls
+      * *maxRolls:int* maximum number of rolls
+      * *chance:double* chance to increase a level of the composter
+      * *material:enum* material of the compostable
