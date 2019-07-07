@@ -57,6 +57,6 @@ The permission for the first section is morecompost.drops.tier2, while the permi
       * *maxCount:int* maximum count of items that will be dropped, *default 1*, *used by: item*
       * *displayName:String* display name of the material, *used by: item*
       * *lore:List<String>* list of string of the lore, *used by: item*
-      * *minAmount:int* minimum amount of experience that will be dropped, *used by: experience*
-      * *maxAmount:int* maximum amount of experience that will be dropped, *used by: experience*
+      * *minAmount:int* minimum amount of experience that will be dropped, *default 5*, *used by: experience*
+      * *maxAmount:int* maximum amount of experience that will be dropped, *default 5*, *used by: experience*
   
