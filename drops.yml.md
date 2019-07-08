@@ -48,7 +48,7 @@ The permission for the first section is morecompost.drops.tier2, while the permi
 ### Parameters of drops.yml
 
 * *[key]:ConnfigurationSection* is the key of the permission
-  * *priority:int* priority of the droptable, the less it is, the more important it is, can go from 1 to 1000000
+  * *priority:int* priority of the droptable, the less it is, the more important it is, *can go from 1 to 1000000*
   * *minRolls:int* minimum number of rolls, *default 1*
   * *maxRolls:int* maximum number of rolls, *default 1*
   * *drops:ConfigurationSection* section of the drops to add
