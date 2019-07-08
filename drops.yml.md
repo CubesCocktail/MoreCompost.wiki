@@ -1,6 +1,6 @@
 drops.yml is a YAML configuration file that contains informations about drops that will be drop by composters. To give a certain permission to a player you have to give the permission morecompost.drops.[key], where key is the name of the section that contains the desired drop.
 
-All the sections must be ordered from the most important to the least important, eventually you can add a default section that will replace the default drops of the composter.
+The priority tag is used to define which permissions should be prioritized, if a player possesser more of one. If priority is not present, the drops will be listed based on which one is placed before others in drops.yml. I suggest to always add priority to avoid confusion. Default will always have the least priority
 
 A full example of a correct drops.yml can be found here.
 
@@ -8,6 +8,7 @@ A full example of a correct drops.yml can be found here.
 
 ```
 tier2:
+  priority: 1
   minRolls: 2
   maxRolls: 3
   drops:
@@ -26,6 +27,7 @@ tier2:
       minAmount: 20
       maxAmount: 40
 tier1:
+  priority: 2
   drops:
     '1':
       weight: 1
@@ -46,6 +48,7 @@ The permission for the first section is morecompost.drops.tier2, while the permi
 ### Parameters of drops.yml
 
 * *[key]:ConnfigurationSection* is the key of the permission
+  * *priority:int* priority of the droptable, the less it is, the more important it is, can go from 1 to 1000000
   * *minRolls:int* minimum number of rolls, *default 1*
   * *maxRolls:int* maximum number of rolls, *default 1*
   * *drops:ConfigurationSection* section of the drops to add
