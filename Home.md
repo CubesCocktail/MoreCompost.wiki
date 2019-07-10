@@ -13,6 +13,8 @@ MoreCompost provides few but useful commands:
  * `/mc help` prints the help message.
  * `/mc reload` reloads configuration files.
  * `/mc inspect` shows the owner of the composter you are looking at.
+ * `/mc drops`opens drops menu
+ * `/mc compostables` opens compostables menu
 
 ## Modify composter drops
 
