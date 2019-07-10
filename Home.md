@@ -16,7 +16,7 @@ MoreCompost provides few but useful commands:
  * `/mc drops`opens drops menu
  * `/mc compostables` opens compostables menu
 
-### Drops
+# Drops
 
 ## What are drops
 
@@ -28,7 +28,7 @@ You can define drop tables to be associated to a permission, this permission wil
 To modify composter drops you need to edit the drops.yml file that will be created after the first execution of the plugin. The correct way to do it is described in [this page](drops.yml).
 You can edit drops by typing /mc drops, in the menu that will be opened you will be able to modify every drop.
 
-### Compostables
+# Compostables
 
 ## What are compostables
 
