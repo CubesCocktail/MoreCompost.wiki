@@ -1,7 +1,7 @@
 compostables.yml is a YAML configuration file that defines custom compostables, which are items that can be put inside composters, which have custom values of chance of success and number of rolls.
 You can even implement a custom default tier, in which you can override default minecraft compostables using the parameter replaceDefaultCompostables: true and add your new ones.
 The permissions for compostables is morecompost.compostables.[key] where key is the key of the configuration section.
-The first permission will be selected when a player uses a custom compostables, so the sections **must** be ordered from the most to the least important.
+The order of permission is based on priority, a parameters that will be set for each compostable table, tables with no set priority will be ordered by the order in the configuration file.
 In the following section is presented an example of compostables.yml
 
 ### Example of compostables.yml
