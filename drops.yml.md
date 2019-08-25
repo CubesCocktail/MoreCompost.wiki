@@ -62,5 +62,5 @@ The permission for the first section is morecompost.drops.tier2, while the permi
       * *lore:List<String>* list of string of the lore, *used by: item, head*
       * *minAmount:int* minimum amount of experience that will be dropped, *default 5*, *used by: experience*
       * *maxAmount:int* maximum amount of experience that will be dropped, *default 5*, *used by: experience*
-      * *texture:String* texture value of the head that will be dropped, *default [this one](https://minecraft-heads.com/custom-heads/decoration/1682-poop), *used by: head*
+      * *texture:String* texture value of the head that will be dropped, *default [this one](https://minecraft-heads.com/custom-heads/decoration/1682-poop)*, *used by: head*
   
