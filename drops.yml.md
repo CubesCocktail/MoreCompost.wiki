@@ -54,12 +54,13 @@ The permission for the first section is morecompost.drops.tier2, while the permi
   * *drops:ConfigurationSection* section of the drops to add
     * *[id]:ConfigurationSection* section of a drop
       * *weight:int* weight of the probability that will drop will be chosen, *default 1*
-      * *type:enum* type of the drop, *default item*, available: *item, experience*
+      * *type:enum* type of the drop, *default item*, available: *item, experience, head*
       * *material:enum* material type of the item to be dropped, *default DIRT*, *used by: item*
-      * *minCount:int* minimum count of items that will be dropped, *default 1*, *used by: item*
-      * *maxCount:int* maximum count of items that will be dropped, *default 1*, *used by: item*
-      * *displayName:String* display name of the material, *used by: item*
-      * *lore:List<String>* list of string of the lore, *used by: item*
+      * *minCount:int* minimum count of items that will be dropped, *default 1*, *used by: item, head*
+      * *maxCount:int* maximum count of items that will be dropped, *default 1*, *used by: item, head*
+      * *displayName:String* display name of the material, *used by: item, head*
+      * *lore:List<String>* list of string of the lore, *used by: item, head*
       * *minAmount:int* minimum amount of experience that will be dropped, *default 5*, *used by: experience*
       * *maxAmount:int* maximum amount of experience that will be dropped, *default 5*, *used by: experience*
+      * *texture:String* texture value of the head that will be dropped, *default [this one](https://minecraft-heads.com/custom-heads/decoration/1682-poop), *used by: head*
   
