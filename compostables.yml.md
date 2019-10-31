@@ -48,3 +48,4 @@ Note that the permission for tier2 is morecompost.compostables.tier2, while the 
         * *maxRolls:int* maximum number of rolls
         * *chance:double* chance to increase a level of the composter
         * *material:enum* material of the compostable
+        * *forcedDropTableId:String* id of the drop table used if a composter is entirely filled by this compostable
