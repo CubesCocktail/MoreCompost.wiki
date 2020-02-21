@@ -25,7 +25,6 @@ You can define drop tables to be associated to a permission, this permission wil
 
 ## Modify composter drops
 
-To modify composter drops you need to edit the drops.yml file that will be created after the first execution of the plugin. The correct way to do it is described in [this page](drops.yml).
 You can edit drops by typing /mc drops, in the menu that will be opened you will be able to modify every drop.
 
 # Compostables
@@ -37,5 +36,4 @@ You can define compostable tables, that will be associated to permissions. The p
 
 ## Modify compostables
 
-To modify compostables you need to edit the compostables.yml file that will be created after the first execution of the plugin. The correct way to do it is described in [this page](compostables.yml).
 You can edit compostables by typing /mc compostables, in the menu that will be opened you will be able to modify every compostable.
