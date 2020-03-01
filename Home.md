@@ -16,6 +16,27 @@ MoreCompost provides few but useful commands:
  * `/mc drops`opens drops menu
  * `/mc compostables` opens compostables menu
 
+## Permissions
+
+MoreCompost uses some useful permissions:
+
+Commands permissions:
+* `morecompost.commands.compostables` description: Opening compostables menu permission default: op
+* `morecompost.commands.drops` Opening drops menu permission default: op
+* `morecompost.commands.help` description: Print help message permission default: op
+* `morecompost.commands.inspect` description: Inspect blocks permission default: op
+* `morecompost.commands.reload` description: Reload configuration files permission default: op
+* `morecompost.commands.*` description: Wildcard MoreCompost editing permission default: op
+
+Composter custom drops permissions:
+* `morecompost.drops.[id]` description: Access to the drops of the droptable having [id] as its id, only the highest priority droptable will be used
+
+Composter custom compostables permissions:
+* `morecompost.compostables.[id]` description: Access to the compostables of the compostabletable having [id] as its id, only the highest priority compostabletable will be used
+
+Example:
+Let's say you want to give to a group of players access to the droptable called "tierOne", you will have to give to that group the permission `morecompost.drops.tierOne`. Let's say instead you want to give players access to the compostabletable named "anotherTier", you need to give them the permission `morecompost.compostables.anotherTier`
+
 # Drops
 
 ## What are drops
