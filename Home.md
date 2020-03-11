@@ -15,6 +15,11 @@ MoreCompost provides few but useful commands:
  * `/mc inspect` shows the owner of the composter you are looking at.
  * `/mc drops`opens drops menu
  * `/mc compostables` opens compostables menu
+ * `/mc about` Print the plugin info.
+
+ * `/composter help` Print the help message.
+ * `/composter drops` Show the drops and their percentage.
+ * `/composter compostables` Show a list of custom compostables.
 
 ## Permissions
 
